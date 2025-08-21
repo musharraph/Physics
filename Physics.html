@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Futuristic Physics Portal by Sir Musharraf</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+        header {
+            background: rgba(0, 0, 0, 0.7);
+            padding: 20px;
+            text-align: center;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 8px rgba(0, 255, 255, 0.2);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            animation: glow 2s infinite alternate;
+        }
+        @keyframes glow {
+            from { text-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff; }
+            to { text-shadow: 0 0 20px #00ffff, 0 0 30px #00ffff; }
+        }
+        nav {
+            margin-top: 10px;
+        }
+        nav a {
+            color: #00ffff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 1.2em;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #ff00ff;
+        }
+        main {
+            margin-top: 100px;
+            padding: 20px;
+        }
+        section {
+            margin: 50px 0;
+            padding: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(0, 255, 255, 0.3);
+            animation: fadeIn 1s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        h2 {
+            color: #00ffff;
+            text-shadow: 0 0 10px #00ffff;
+        }
+        p {
+            line-height: 1.6;
+            font-size: 1.1em;
+        }
+        .particle {
+            position: absolute;
+            background: #00ffff;
+            border-radius: 50%;
+            opacity: 0.5;
+            animation: particleMove 10s linear infinite;
+        }
+        @keyframes particleMove {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(100vw, 100vh); }
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.7);
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Futuristic Physics Portal</h1>
+        <nav>
+            <a href="#quantum">Quantum Mechanics</a>
+            <a href="#relativity">Relativity</a>
+            <a href="#cosmology">Cosmology</a>
+        </nav>
+    </header>
+    <main>
+        <section id="intro">
+            <h2>Welcome to the Future of Physics</h2>
+            <p>Explore the mysteries of the universe through a futuristic lens. Created by Sir Musharraf.</p>
+        </section>
+        <section id="quantum">
+            <h2>Quantum Mechanics</h2>
+            <p>Dive into the world of subatomic particles, superposition, and entanglement. In the future, quantum computing will revolutionize technology.</p>
+        </section>
+        <section id="relativity">
+            <h2>Theory of Relativity</h2>
+            <p>Understand space-time curvature, black holes, and the speed of light. Einstein's legacy propels us into interstellar travel.</p>
+        </section>
+        <section id="cosmology">
+            <h2>Cosmology</h2>
+            <p>From the Big Bang to multiverses, discover the origins and fate of our cosmos in a high-tech era.</p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Sir Musharraf. All rights reserved.</p>
+    </footer>
+
+    <!-- Futuristic particles for background effect -->
+    <script>
+        function createParticle() {
+            const particle = document.createElement('div');
+            particle.classList.add('particle');
+            particle.style.width = `${Math.random() * 5 + 2}px`;
+            particle.style.height = particle.style.width;
+            particle.style.left = `${Math.random() * 100}vw`;
+            particle.style.top = `${Math.random() * 100}vh`;
+            particle.style.animationDuration = `${Math.random() * 5 + 5}s`;
+            document.body.appendChild(particle);
+            setTimeout(() => particle.remove(), 10000);
+        }
+        setInterval(createParticle, 200);
+    </script>
+</body>
+</html>
